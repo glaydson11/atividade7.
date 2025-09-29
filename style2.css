@@ -1,0 +1,64 @@
+body {
+    background-color: #1a1a1a; /* Cinza escuro */
+    color: #e0e0e0; /* Cinza claro para o texto */
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h2 {
+    color: #ff0000; /* Vermelho vibrante */
+    border-bottom: 2px solid #ff0000;
+    padding-bottom: 5px;
+}
+
+p a {
+    color: #ff0000;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+p a:hover {
+    text-decoration: underline;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #333; /* Fundo da tabela cinza escuro */
+    color: #e0e0e0;
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #555; /* Linha de separação mais clara */
+}
+
+th {
+    background-color: #ff0000;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+tr:nth-child(even) {
+    background-color: #444; /* Linhas pares com um cinza um pouco mais claro */
+}
+
+tr:hover {
+    background-color: #555; /* Efeito de hover */
+}
+
+td a {
+    color: #ff0000;
+    text-decoration: none;
+}
+
+td a:hover {
+    text-decoration: underline;
+}
+
+.empty-message {
+    font-style: italic;
+    color: #aaa;
+}
